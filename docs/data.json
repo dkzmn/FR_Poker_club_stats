@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25T10:14:22+00:00",
+ "generated_at": "2026-12-02T18:58:48+00:00",
  "channel": "FRPokerClub",
  "player_names": {
   "soulknight": "SoulKnight",
@@ -126,20 +126,24 @@
   "джаш": "Джаш",
   "f4ntik": "F4ntik",
   "ivan": "IVAN",
+  "pigeon": "Pigeon",
+  "золотыезубы": "Золотые зубы",
+  "zubo4istka": "Zubo4istka",
+  "шулер228": "Шулер228",
+  "atlas": "Atlas",
+  "анаконда": "Анаконда",
+  "shiro": "Shiro",
+  "kataklizm": "KaTaKLIZM",
   "сокол": "Сокол",
   "mordvin": "Mordvin",
   "smile": "Smile",
-  "atlas": "Atlas",
   "katamaran": "Katamaran",
   "maxander": "maxander",
   "kate": "kATE",
   "julvern": "JulVern",
-  "pigeon": "Pigeon",
   "maximus": "Maximus",
-  "шулер228": "Шулер228",
   "марияигоревна": "Мария Игоревна",
   "алена": "Алёна",
-  "kataklizm": "KaTaKLIZM",
   "maax": "mAAx",
   "zaman": "Zaman",
   "тайлердерден": "Тайлер Дерден",
@@ -1210,13 +1214,13 @@
    "id": 3,
    "name": "Сезон 3",
    "start": "2026-08-30",
-   "end": "2026-12-31",
-   "tournaments_count": 36,
+   "end": "2026-11-29",
+   "tournaments_count": 38,
    "leaderboard": [
     {
      "player_key": "dk",
-     "points": 33950,
-     "games": 21,
+     "points": 34150,
+     "games": 22,
      "wins": 3,
      "seconds": 3,
      "thirds": 5,
@@ -1225,9 +1229,20 @@
      "bh_titles": 4
     },
     {
+     "player_key": "гурупокера",
+     "points": 30190,
+     "games": 25,
+     "wins": 0,
+     "seconds": 6,
+     "thirds": 2,
+     "podiums": 8,
+     "kills": 35,
+     "bh_titles": 2
+    },
+    {
      "player_key": "onetao",
-     "points": 29550,
-     "games": 19,
+     "points": 29880,
+     "games": 20,
      "wins": 2,
      "seconds": 4,
      "thirds": 2,
@@ -1247,26 +1262,26 @@
      "bh_titles": 1
     },
     {
-     "player_key": "гурупокера",
-     "points": 26530,
-     "games": 23,
-     "wins": 0,
-     "seconds": 5,
-     "thirds": 2,
-     "podiums": 7,
-     "kills": 34,
-     "bh_titles": 2
-    },
-    {
      "player_key": "soulknight",
-     "points": 19880,
-     "games": 34,
-     "wins": 1,
+     "points": 27340,
+     "games": 36,
+     "wins": 2,
      "seconds": 0,
      "thirds": 3,
-     "podiums": 4,
-     "kills": 18,
+     "podiums": 5,
+     "kills": 23,
      "bh_titles": 0
+    },
+    {
+     "player_key": "ивананисимов",
+     "points": 20570,
+     "games": 13,
+     "wins": 1,
+     "seconds": 2,
+     "thirds": 1,
+     "podiums": 4,
+     "kills": 15,
+     "bh_titles": 1
     },
     {
      "player_key": "xz_nike",
@@ -1280,9 +1295,20 @@
      "bh_titles": 0
     },
     {
+     "player_key": "pannda",
+     "points": 18710,
+     "games": 15,
+     "wins": 1,
+     "seconds": 2,
+     "thirds": 1,
+     "podiums": 4,
+     "kills": 5,
+     "bh_titles": 0
+    },
+    {
      "player_key": "krysyuk",
-     "points": 17930,
-     "games": 13,
+     "points": 18460,
+     "games": 14,
      "wins": 1,
      "seconds": 0,
      "thirds": 4,
@@ -1292,47 +1318,25 @@
     },
     {
      "player_key": "вуки",
-     "points": 17330,
-     "games": 9,
+     "points": 18430,
+     "games": 11,
      "wins": 3,
      "seconds": 0,
      "thirds": 2,
      "podiums": 5,
-     "kills": 10,
-     "bh_titles": 0
-    },
-    {
-     "player_key": "pannda",
-     "points": 16890,
-     "games": 14,
-     "wins": 1,
-     "seconds": 2,
-     "thirds": 1,
-     "podiums": 4,
-     "kills": 5,
+     "kills": 14,
      "bh_titles": 0
     },
     {
      "player_key": "lo",
-     "points": 16800,
-     "games": 14,
+     "points": 17660,
+     "games": 15,
      "wins": 2,
      "seconds": 0,
      "thirds": 2,
      "podiums": 4,
      "kills": 5,
      "bh_titles": 0
-    },
-    {
-     "player_key": "ивананисимов",
-     "points": 16640,
-     "games": 12,
-     "wins": 1,
-     "seconds": 2,
-     "thirds": 0,
-     "podiums": 3,
-     "kills": 15,
-     "bh_titles": 1
     },
     {
      "player_key": "kobra",
@@ -1343,6 +1347,17 @@
      "thirds": 2,
      "podiums": 3,
      "kills": 20,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "kir",
+     "points": 15040,
+     "games": 10,
+     "wins": 1,
+     "seconds": 1,
+     "thirds": 0,
+     "podiums": 2,
+     "kills": 7,
      "bh_titles": 0
     },
     {
@@ -1357,15 +1372,15 @@
      "bh_titles": 0
     },
     {
-     "player_key": "kir",
-     "points": 12400,
+     "player_key": "rixter",
+     "points": 13160,
      "games": 9,
      "wins": 1,
      "seconds": 1,
-     "thirds": 0,
-     "podiums": 2,
-     "kills": 7,
-     "bh_titles": 0
+     "thirds": 1,
+     "podiums": 3,
+     "kills": 8,
+     "bh_titles": 1
     },
     {
      "player_key": "laposjr",
@@ -1390,13 +1405,24 @@
      "bh_titles": 0
     },
     {
-     "player_key": "rixter",
-     "points": 8610,
+     "player_key": "жабазина",
+     "points": 7610,
      "games": 7,
+     "wins": 1,
+     "seconds": 1,
+     "thirds": 0,
+     "podiums": 2,
+     "kills": 1,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "одинребай",
+     "points": 6970,
+     "games": 3,
      "wins": 0,
      "seconds": 1,
-     "thirds": 1,
-     "podiums": 2,
+     "thirds": 0,
+     "podiums": 1,
      "kills": 0,
      "bh_titles": 0
     },
@@ -1412,24 +1438,46 @@
      "bh_titles": 0
     },
     {
-     "player_key": "жабазина",
-     "points": 6350,
-     "games": 6,
-     "wins": 1,
-     "seconds": 1,
-     "thirds": 0,
-     "podiums": 2,
-     "kills": 1,
-     "bh_titles": 0
-    },
-    {
      "player_key": "leo",
-     "points": 5980,
-     "games": 8,
+     "points": 6610,
+     "games": 9,
      "wins": 0,
      "seconds": 0,
      "thirds": 0,
      "podiums": 0,
+     "kills": 1,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "гаррилудини",
+     "points": 6520,
+     "games": 5,
+     "wins": 1,
+     "seconds": 1,
+     "thirds": 0,
+     "podiums": 2,
+     "kills": 5,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "сицилиец",
+     "points": 6490,
+     "games": 3,
+     "wins": 0,
+     "seconds": 1,
+     "thirds": 0,
+     "podiums": 1,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "f4ntik",
+     "points": 6010,
+     "games": 3,
+     "wins": 1,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 1,
      "kills": 1,
      "bh_titles": 0
     },
@@ -1445,17 +1493,6 @@
      "bh_titles": 0
     },
     {
-     "player_key": "гаррилудини",
-     "points": 5540,
-     "games": 3,
-     "wins": 1,
-     "seconds": 1,
-     "thirds": 0,
-     "podiums": 2,
-     "kills": 3,
-     "bh_titles": 0
-    },
-    {
      "player_key": "папавздании",
      "points": 5380,
      "games": 4,
@@ -1465,17 +1502,6 @@
      "podiums": 2,
      "kills": 6,
      "bh_titles": 1
-    },
-    {
-     "player_key": "f4ntik",
-     "points": 5210,
-     "games": 1,
-     "wins": 1,
-     "seconds": 0,
-     "thirds": 0,
-     "podiums": 1,
-     "kills": 0,
-     "bh_titles": 0
     },
     {
      "player_key": "fin",
@@ -1599,17 +1625,6 @@
      "bh_titles": 0
     },
     {
-     "player_key": "сицилиец",
-     "points": 3250,
-     "games": 2,
-     "wins": 0,
-     "seconds": 1,
-     "thirds": 0,
-     "podiums": 1,
-     "kills": 0,
-     "bh_titles": 0
-    },
-    {
      "player_key": "евражка",
      "points": 3200,
      "games": 1,
@@ -1676,17 +1691,6 @@
      "bh_titles": 0
     },
     {
-     "player_key": "одинребай",
-     "points": 2210,
-     "games": 2,
-     "wins": 0,
-     "seconds": 0,
-     "thirds": 0,
-     "podiums": 0,
-     "kills": 0,
-     "bh_titles": 0
-    },
-    {
      "player_key": "wride",
      "points": 2190,
      "games": 3,
@@ -1695,6 +1699,28 @@
      "thirds": 0,
      "podiums": 0,
      "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "шулер228",
+     "points": 2180,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "джаш",
+     "points": 2160,
+     "games": 3,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 1,
+     "podiums": 1,
+     "kills": 1,
      "bh_titles": 0
     },
     {
@@ -1830,6 +1856,28 @@
      "bh_titles": 0
     },
     {
+     "player_key": "pigeon",
+     "points": 920,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "золотыезубы",
+     "points": 920,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 2,
+     "bh_titles": 0
+    },
+    {
      "player_key": "oleg",
      "points": 900,
      "games": 2,
@@ -1864,6 +1912,17 @@
     },
     {
      "player_key": "ivan",
+     "points": 720,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "atlas",
      "points": 720,
      "games": 1,
      "wins": 0,
@@ -1984,6 +2043,17 @@
      "bh_titles": 0
     },
     {
+     "player_key": "анаконда",
+     "points": 360,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
      "player_key": "боба",
      "points": 350,
      "games": 1,
@@ -2050,7 +2120,29 @@
      "bh_titles": 0
     },
     {
+     "player_key": "shiro",
+     "points": 230,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
      "player_key": "опер_228",
+     "points": 210,
+     "games": 1,
+     "wins": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "podiums": 0,
+     "kills": 0,
+     "bh_titles": 0
+    },
+    {
+     "player_key": "zubo4istka",
      "points": 210,
      "games": 1,
      "wins": 0,
@@ -2094,8 +2186,8 @@
      "bh_titles": 0
     },
     {
-     "player_key": "valma",
-     "points": 160,
+     "player_key": "kataklizm",
+     "points": 170,
      "games": 1,
      "wins": 0,
      "seconds": 0,
@@ -2105,7 +2197,7 @@
      "bh_titles": 0
     },
     {
-     "player_key": "джаш",
+     "player_key": "valma",
      "points": 160,
      "games": 1,
      "wins": 0,
@@ -2127,6 +2219,16 @@
      "bh_titles": 0
     }
    ],
+   "champion_key": "туз",
+   "final_msg_id": 829
+  },
+  {
+   "id": 4,
+   "name": "Сезон 4",
+   "start": "2026-11-30",
+   "end": "2027-03-31",
+   "tournaments_count": 0,
+   "leaderboard": [],
    "champion_key": null,
    "final_msg_id": null
   }
@@ -8505,6 +8607,345 @@
      "points": 210
     }
    ]
+  },
+  {
+   "msg_id": 806,
+   "date": "2026-11-25",
+   "name": "BOUNTY",
+   "is_final": false,
+   "season_id": 3,
+   "bounty_hunter_key": "rixter",
+   "bounty_hunter_kills": 8,
+   "results": [
+    {
+     "place": 1,
+     "player_key": "rixter",
+     "kills": 8,
+     "points": 3530
+    },
+    {
+     "place": 2,
+     "player_key": "гурупокера",
+     "kills": 1,
+     "points": 2170
+    },
+    {
+     "place": 3,
+     "player_key": "джаш",
+     "kills": 1,
+     "points": 1670
+    },
+    {
+     "place": 4,
+     "player_key": "soulknight",
+     "kills": 5,
+     "points": 1710
+    },
+    {
+     "place": 5,
+     "player_key": "pigeon",
+     "kills": 0,
+     "points": 920
+    },
+    {
+     "place": 6,
+     "player_key": "золотыезубы",
+     "kills": 2,
+     "points": 920
+    },
+    {
+     "place": 7,
+     "player_key": "гаррилудини",
+     "kills": 2,
+     "points": 750
+    },
+    {
+     "place": 8,
+     "player_key": "f4ntik",
+     "kills": 1,
+     "points": 530
+    },
+    {
+     "place": 9,
+     "player_key": "onetao",
+     "kills": 0,
+     "points": 330
+    },
+    {
+     "place": 10,
+     "player_key": "вуки",
+     "kills": 4,
+     "points": 660
+    },
+    {
+     "place": 11,
+     "player_key": "zubo4istka",
+     "kills": 0,
+     "points": 210
+    }
+   ]
+  },
+  {
+   "msg_id": 815,
+   "date": "2026-11-27",
+   "name": "DISCIPLINE",
+   "is_final": false,
+   "season_id": 3,
+   "bounty_hunter_key": null,
+   "bounty_hunter_kills": null,
+   "results": [
+    {
+     "place": 1,
+     "player_key": "soulknight",
+     "kills": null,
+     "points": 5750
+    },
+    {
+     "place": 2,
+     "player_key": "одинребай",
+     "kills": null,
+     "points": 4760
+    },
+    {
+     "place": 3,
+     "player_key": "ивананисимов",
+     "kills": null,
+     "points": 3930
+    },
+    {
+     "place": 4,
+     "player_key": "сицилиец",
+     "kills": null,
+     "points": 3240
+    },
+    {
+     "place": 5,
+     "player_key": "kir",
+     "kills": null,
+     "points": 2640
+    },
+    {
+     "place": 6,
+     "player_key": "шулер228",
+     "kills": null,
+     "points": 2180
+    },
+    {
+     "place": 7,
+     "player_key": "pannda",
+     "kills": null,
+     "points": 1820
+    },
+    {
+     "place": 8,
+     "player_key": "гурупокера",
+     "kills": null,
+     "points": 1490
+    },
+    {
+     "place": 9,
+     "player_key": "жабазина",
+     "kills": null,
+     "points": 1260
+    },
+    {
+     "place": 10,
+     "player_key": "rixter",
+     "kills": null,
+     "points": 1020
+    },
+    {
+     "place": 11,
+     "player_key": "lo",
+     "kills": null,
+     "points": 860
+    },
+    {
+     "place": 12,
+     "player_key": "atlas",
+     "kills": null,
+     "points": 720
+    },
+    {
+     "place": 13,
+     "player_key": "leo",
+     "kills": null,
+     "points": 630
+    },
+    {
+     "place": 14,
+     "player_key": "krysyuk",
+     "kills": null,
+     "points": 530
+    },
+    {
+     "place": 15,
+     "player_key": "вуки",
+     "kills": null,
+     "points": 440
+    },
+    {
+     "place": 16,
+     "player_key": "анаконда",
+     "kills": null,
+     "points": 360
+    },
+    {
+     "place": 17,
+     "player_key": "джаш",
+     "kills": null,
+     "points": 330
+    },
+    {
+     "place": 18,
+     "player_key": "f4ntik",
+     "kills": null,
+     "points": 270
+    },
+    {
+     "place": 19,
+     "player_key": "shiro",
+     "kills": null,
+     "points": 230
+    },
+    {
+     "place": 20,
+     "player_key": "гаррилудини",
+     "kills": null,
+     "points": 230
+    },
+    {
+     "place": 21,
+     "player_key": "dk",
+     "kills": null,
+     "points": 200
+    },
+    {
+     "place": 22,
+     "player_key": "kataklizm",
+     "kills": null,
+     "points": 170
+    }
+   ]
+  },
+  {
+   "msg_id": 829,
+   "date": "2026-11-29",
+   "name": "ФИНАЛ СЕЗОНА",
+   "is_final": true,
+   "season_id": 3,
+   "bounty_hunter_key": null,
+   "bounty_hunter_kills": null,
+   "results": [
+    {
+     "place": 1,
+     "player_key": "туз",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 2,
+     "player_key": "kir",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 3,
+     "player_key": "lo",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 4,
+     "player_key": "pannda",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 5,
+     "player_key": "витяконь",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 6,
+     "player_key": "laposjr",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 7,
+     "player_key": "вуки",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 8,
+     "player_key": "ивананисимов",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 9,
+     "player_key": "гурупокера",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 10,
+     "player_key": "rixter",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 11,
+     "player_key": "krysyuk",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 12,
+     "player_key": "ягодка",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 13,
+     "player_key": "onetao",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 14,
+     "player_key": "dk",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 15,
+     "player_key": "одинребай",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 16,
+     "player_key": "xz_nike",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 17,
+     "player_key": "жабазина",
+     "kills": null,
+     "points": null
+    },
+    {
+     "place": 18,
+     "player_key": "andreyptichies",
+     "kills": null,
+     "points": null
+    }
+   ]
   }
  ],
  "cash": {
@@ -9663,12 +10104,23 @@
     "name": "Серия 2",
     "start": "2026-11-16",
     "end": "2027-03-31",
-    "sessions_count": 1,
+    "sessions_count": 2,
     "leaderboard": [
+     {
+      "player_key": "soulknight",
+      "chips": 260300,
+      "sessions": 2,
+      "plus_games": 1,
+      "wins": 1,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 1,
+      "best_chips": 260300
+     },
      {
       "player_key": "smile",
       "chips": 188700,
-      "sessions": 1,
+      "sessions": 2,
       "plus_games": 1,
       "wins": 1,
       "seconds": 0,
@@ -9678,14 +10130,25 @@
      },
      {
       "player_key": "onetao",
-      "chips": 154300,
-      "sessions": 1,
-      "plus_games": 1,
+      "chips": 176400,
+      "sessions": 2,
+      "plus_games": 2,
       "wins": 0,
       "seconds": 1,
       "thirds": 0,
       "podiums": 1,
       "best_chips": 154300
+     },
+     {
+      "player_key": "xz_nike",
+      "chips": 151600,
+      "sessions": 2,
+      "plus_games": 1,
+      "wins": 0,
+      "seconds": 1,
+      "thirds": 0,
+      "podiums": 1,
+      "best_chips": 151600
      },
      {
       "player_key": "боба",
@@ -9721,6 +10184,39 @@
       "best_chips": 90500
      },
      {
+      "player_key": "николета",
+      "chips": 82700,
+      "sessions": 2,
+      "plus_games": 1,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 1,
+      "podiums": 1,
+      "best_chips": 82700
+     },
+     {
+      "player_key": "marilove",
+      "chips": 51100,
+      "sessions": 1,
+      "plus_games": 1,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 51100
+     },
+     {
+      "player_key": "гурупокера",
+      "chips": 0,
+      "sessions": 2,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
       "player_key": "maax",
       "chips": 0,
       "sessions": 1,
@@ -9744,28 +10240,6 @@
      },
      {
       "player_key": "тайлердерден",
-      "chips": 0,
-      "sessions": 1,
-      "plus_games": 0,
-      "wins": 0,
-      "seconds": 0,
-      "thirds": 0,
-      "podiums": 0,
-      "best_chips": 0
-     },
-     {
-      "player_key": "soulknight",
-      "chips": 0,
-      "sessions": 1,
-      "plus_games": 0,
-      "wins": 0,
-      "seconds": 0,
-      "thirds": 0,
-      "podiums": 0,
-      "best_chips": 0
-     },
-     {
-      "player_key": "гурупокера",
       "chips": 0,
       "sessions": 1,
       "plus_games": 0,
@@ -9842,28 +10316,6 @@
       "best_chips": 0
      },
      {
-      "player_key": "николета",
-      "chips": 0,
-      "sessions": 1,
-      "plus_games": 0,
-      "wins": 0,
-      "seconds": 0,
-      "thirds": 0,
-      "podiums": 0,
-      "best_chips": 0
-     },
-     {
-      "player_key": "xz_nike",
-      "chips": 0,
-      "sessions": 1,
-      "plus_games": 0,
-      "wins": 0,
-      "seconds": 0,
-      "thirds": 0,
-      "podiums": 0,
-      "best_chips": 0
-     },
-     {
       "player_key": "дэн",
       "chips": 0,
       "sessions": 1,
@@ -9876,6 +10328,72 @@
      },
      {
       "player_key": "белый",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "f4ntik",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "andreyptichies",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "марияигоревна",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "ivan",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "джаш",
+      "chips": 0,
+      "sessions": 1,
+      "plus_games": 0,
+      "wins": 0,
+      "seconds": 0,
+      "thirds": 0,
+      "podiums": 0,
+      "best_chips": 0
+     },
+     {
+      "player_key": "10off",
       "chips": 0,
       "sessions": 1,
       "plus_games": 0,
@@ -9995,6 +10513,80 @@
         "chips": 0
        }
       ]
+     },
+     {
+      "msg_id": 822,
+      "date": "2026-11-28",
+      "name": "NO MONEY CASH",
+      "is_final": false,
+      "season_id": 2,
+      "results": [
+       {
+        "place": 1,
+        "player_key": "soulknight",
+        "chips": 260300
+       },
+       {
+        "place": 2,
+        "player_key": "xz_nike",
+        "chips": 151600
+       },
+       {
+        "place": 3,
+        "player_key": "николета",
+        "chips": 82700
+       },
+       {
+        "place": 4,
+        "player_key": "marilove",
+        "chips": 51100
+       },
+       {
+        "place": 5,
+        "player_key": "onetao",
+        "chips": 22100
+       },
+       {
+        "place": 6,
+        "player_key": "f4ntik",
+        "chips": 0
+       },
+       {
+        "place": 7,
+        "player_key": "гурупокера",
+        "chips": 0
+       },
+       {
+        "place": 8,
+        "player_key": "andreyptichies",
+        "chips": 0
+       },
+       {
+        "place": 9,
+        "player_key": "марияигоревна",
+        "chips": 0
+       },
+       {
+        "place": 10,
+        "player_key": "ivan",
+        "chips": 0
+       },
+       {
+        "place": 11,
+        "player_key": "джаш",
+        "chips": 0
+       },
+       {
+        "place": 12,
+        "player_key": "smile",
+        "chips": 0
+       },
+       {
+        "place": 13,
+        "player_key": "10off",
+        "chips": 0
+       }
+      ]
      }
     ],
     "champion_key": null,
@@ -10004,15 +10596,15 @@
  },
  "players": {
   "soulknight": {
-   "games": 88,
-   "wins": 7,
+   "games": 90,
+   "wins": 8,
    "seconds": 3,
    "thirds": 8,
-   "fourths": 8,
-   "podiums": 18,
-   "points_total": 66640,
-   "max_points": 3340,
-   "kills": 66,
+   "fourths": 9,
+   "podiums": 19,
+   "points_total": 74100,
+   "max_points": 5750,
+   "kills": 71,
    "bh_titles": 1,
    "deep_wins": 1,
    "joker_wins": 1,
@@ -10031,7 +10623,7 @@
    ],
    "best_season_rank": 2,
    "first_seen": "2026-01-22",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "badges": [
     {
      "emoji": "👑",
@@ -10045,8 +10637,8 @@
     },
     {
      "emoji": "🥇",
-     "text": "7 побед",
-     "n": 7
+     "text": "8 побед",
+     "n": 8
     },
     {
      "emoji": "💀",
@@ -10056,6 +10648,10 @@
     {
      "emoji": "🗡️",
      "text": "Головорез (50+ баунти)"
+    },
+    {
+     "emoji": "💎",
+     "text": "Большой улов (3500+ очков за турнир)"
     },
     {
      "emoji": "💥",
@@ -10142,15 +10738,15 @@
    ]
   },
   "гурупокера": {
-   "games": 67,
+   "games": 70,
    "wins": 14,
-   "seconds": 10,
+   "seconds": 11,
    "thirds": 4,
    "fourths": 7,
-   "podiums": 28,
-   "points_total": 83870,
+   "podiums": 29,
+   "points_total": 87530,
    "max_points": 4010,
-   "kills": 104,
+   "kills": 105,
    "bh_titles": 4,
    "deep_wins": 0,
    "joker_wins": 0,
@@ -10168,11 +10764,15 @@
     [
      2,
      1
+    ],
+    [
+     3,
+     2
     ]
    ],
    "best_season_rank": 1,
    "first_seen": "2026-02-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🏆",
@@ -10184,6 +10784,11 @@
      "text": "№1 рейтинга сезонов 1, 2",
      "n": 2,
      "cls": "crown-gold"
+    },
+    {
+     "emoji": "👑",
+     "text": "№2 рейтинга сезона 3",
+     "cls": "crown-silver"
     },
     {
      "emoji": "🥇",
@@ -10465,13 +11070,13 @@
    "badges": []
   },
   "lo": {
-   "games": 34,
+   "games": 36,
    "wins": 2,
    "seconds": 1,
-   "thirds": 7,
+   "thirds": 8,
    "fourths": 3,
-   "podiums": 10,
-   "points_total": 34455,
+   "podiums": 11,
+   "points_total": 35315,
    "max_points": 2960,
    "kills": 9,
    "bh_titles": 0,
@@ -10483,7 +11088,7 @@
    "rating_top3": [],
    "best_season_rank": 9,
    "first_seen": "2026-03-21",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -10658,13 +11263,13 @@
    ]
   },
   "krysyuk": {
-   "games": 32,
+   "games": 34,
    "wins": 2,
    "seconds": 1,
    "thirds": 9,
    "fourths": 7,
    "podiums": 12,
-   "points_total": 37980,
+   "points_total": 38510,
    "max_points": 3470,
    "kills": 15,
    "bh_titles": 1,
@@ -10676,7 +11281,7 @@
    "rating_top3": [],
    "best_season_rank": 7,
    "first_seen": "2026-04-03",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -10743,13 +11348,13 @@
    "badges": []
   },
   "dk": {
-   "games": 45,
+   "games": 47,
    "wins": 6,
    "seconds": 7,
    "thirds": 10,
    "fourths": 10,
    "podiums": 23,
-   "points_total": 68140,
+   "points_total": 68340,
    "max_points": 5020,
    "kills": 62,
    "bh_titles": 4,
@@ -10766,7 +11371,7 @@
    ],
    "best_season_rank": 1,
    "first_seen": "2026-04-15",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "👑",
@@ -10805,10 +11410,6 @@
      "emoji": "🥊",
      "text": "Bounty-победитель ×3",
      "n": 3
-    },
-    {
-     "emoji": "🔥",
-     "text": "Подиум 50%+ (51% топ-3 при 45 играх)"
     },
     {
      "emoji": "🎖",
@@ -10884,13 +11485,13 @@
    ]
   },
   "pannda": {
-   "games": 35,
+   "games": 37,
    "wins": 3,
    "seconds": 8,
    "thirds": 5,
-   "fourths": 6,
+   "fourths": 7,
    "podiums": 16,
-   "points_total": 44590,
+   "points_total": 46410,
    "max_points": 3300,
    "kills": 22,
    "bh_titles": 1,
@@ -10902,7 +11503,7 @@
    "rating_top3": [],
    "best_season_rank": 6,
    "first_seen": "2026-04-18",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -10980,7 +11581,7 @@
    "badges": []
   },
   "andreyptichies": {
-   "games": 36,
+   "games": 37,
    "wins": 5,
    "seconds": 3,
    "thirds": 1,
@@ -10995,21 +11596,11 @@
    "mafia_wins": 2,
    "bounty_wins": 1,
    "champion_seasons": [],
-   "rating_top3": [
-    [
-     3,
-     3
-    ]
-   ],
-   "best_season_rank": 3,
+   "rating_top3": [],
+   "best_season_rank": 4,
    "first_seen": "2026-04-22",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-29",
    "badges": [
-    {
-     "emoji": "👑",
-     "text": "№3 рейтинга сезона 3",
-     "cls": "crown-bronze"
-    },
     {
      "emoji": "🥇",
      "text": "5 побед",
@@ -11076,7 +11667,7 @@
    ]
   },
   "ягодка": {
-   "games": 26,
+   "games": 27,
    "wins": 3,
    "seconds": 2,
    "thirds": 5,
@@ -11094,7 +11685,7 @@
    "rating_top3": [],
    "best_season_rank": 10,
    "first_seen": "2026-05-06",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -11154,13 +11745,13 @@
    ]
   },
   "leo": {
-   "games": 22,
+   "games": 23,
    "wins": 0,
    "seconds": 1,
    "thirds": 4,
    "fourths": 2,
    "podiums": 5,
-   "points_total": 18370,
+   "points_total": 19000,
    "max_points": 1970,
    "kills": 9,
    "bh_titles": 0,
@@ -11172,7 +11763,7 @@
    "rating_top3": [],
    "best_season_rank": 12,
    "first_seen": "2026-05-23",
-   "last_seen": "2026-10-23",
+   "last_seen": "2026-11-27",
    "badges": [
     {
      "emoji": "🎯",
@@ -11433,13 +12024,13 @@
    "badges": []
   },
   "жабазина": {
-   "games": 10,
+   "games": 12,
    "wins": 1,
    "seconds": 2,
    "thirds": 0,
    "fourths": 0,
    "podiums": 3,
-   "points_total": 10530,
+   "points_total": 11790,
    "max_points": 2570,
    "kills": 3,
    "bh_titles": 0,
@@ -11449,9 +12040,9 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 19,
+   "best_season_rank": 18,
    "first_seen": "2026-06-17",
-   "last_seen": "2026-10-30",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -11487,13 +12078,13 @@
    "badges": []
   },
   "ивананисимов": {
-   "games": 17,
+   "games": 19,
    "wins": 1,
    "seconds": 3,
-   "thirds": 2,
+   "thirds": 3,
    "fourths": 3,
-   "podiums": 6,
-   "points_total": 23430,
+   "podiums": 7,
+   "points_total": 27360,
    "max_points": 4020,
    "kills": 16,
    "bh_titles": 1,
@@ -11503,9 +12094,9 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 11,
+   "best_season_rank": 6,
    "first_seen": "2026-06-21",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -11608,12 +12199,12 @@
    ]
   },
   "туз": {
-   "games": 25,
-   "wins": 5,
+   "games": 26,
+   "wins": 6,
    "seconds": 2,
    "thirds": 3,
    "fourths": 3,
-   "podiums": 10,
+   "podiums": 11,
    "points_total": 32570,
    "max_points": 4380,
    "kills": 24,
@@ -11622,16 +12213,22 @@
    "joker_wins": 1,
    "mafia_wins": 0,
    "bounty_wins": 1,
-   "champion_seasons": [],
+   "champion_seasons": [
+    3
+   ],
    "rating_top3": [],
    "best_season_rank": 6,
    "first_seen": "2026-07-17",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "badges": [
     {
+     "emoji": "🏆",
+     "text": "Чемпион сезона 3"
+    },
+    {
      "emoji": "🥇",
-     "text": "5 побед",
-     "n": 5
+     "text": "6 побед",
+     "n": 6
     },
     {
      "emoji": "💀",
@@ -11773,7 +12370,7 @@
    ]
   },
   "laposjr": {
-   "games": 11,
+   "games": 12,
    "wins": 2,
    "seconds": 2,
    "thirds": 0,
@@ -11789,9 +12386,9 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 15,
+   "best_season_rank": 16,
    "first_seen": "2026-07-22",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -11841,15 +12438,15 @@
    ]
   },
   "гаррилудини": {
-   "games": 10,
+   "games": 12,
    "wins": 1,
    "seconds": 2,
    "thirds": 0,
    "fourths": 0,
    "podiums": 3,
-   "points_total": 12150,
+   "points_total": 13130,
    "max_points": 3020,
-   "kills": 16,
+   "kills": 18,
    "bh_titles": 0,
    "deep_wins": 0,
    "joker_wins": 0,
@@ -11859,7 +12456,7 @@
    "rating_top3": [],
    "best_season_rank": 17,
    "first_seen": "2026-07-26",
-   "last_seen": "2026-09-13",
+   "last_seen": "2026-11-27",
    "badges": [
     {
      "emoji": "🥇",
@@ -12324,7 +12921,7 @@
    "badges": []
   },
   "витяконь": {
-   "games": 9,
+   "games": 10,
    "wins": 1,
    "seconds": 1,
    "thirds": 1,
@@ -12340,9 +12937,9 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 16,
+   "best_season_rank": 17,
    "first_seen": "2026-09-04",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -12352,6 +12949,10 @@
     {
      "emoji": "🥊",
      "text": "Bounty-победитель"
+    },
+    {
+     "emoji": "🎯",
+     "text": "Частый гость (10+ турниров)"
     }
    ]
   },
@@ -12372,7 +12973,7 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 37,
+   "best_season_rank": 38,
    "first_seen": "2026-09-09",
    "last_seen": "2026-09-09",
    "badges": [
@@ -12409,19 +13010,19 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 55,
+   "best_season_rank": 57,
    "first_seen": "2026-09-09",
    "last_seen": "2026-10-11",
    "badges": []
   },
   "onetao": {
-   "games": 19,
+   "games": 21,
    "wins": 2,
    "seconds": 4,
    "thirds": 2,
    "fourths": 2,
    "podiums": 8,
-   "points_total": 29550,
+   "points_total": 29880,
    "max_points": 4820,
    "kills": 30,
    "bh_titles": 2,
@@ -12433,17 +13034,17 @@
    "rating_top3": [
     [
      3,
-     2
+     3
     ]
    ],
-   "best_season_rank": 2,
+   "best_season_rank": 3,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "👑",
-     "text": "№2 рейтинга сезона 3",
-     "cls": "crown-silver"
+     "text": "№3 рейтинга сезона 3",
+     "cls": "crown-bronze"
     },
     {
      "emoji": "🥇",
@@ -12494,7 +13095,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 75,
+   "best_season_rank": 81,
    "first_seen": "2026-09-13",
    "last_seen": "2026-09-20",
    "badges": []
@@ -12516,13 +13117,13 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 31,
+   "best_season_rank": 33,
    "first_seen": "2026-09-16",
    "last_seen": "2026-10-01",
    "badges": []
   },
   "xz_nike": {
-   "games": 12,
+   "games": 13,
    "wins": 3,
    "seconds": 0,
    "thirds": 0,
@@ -12538,9 +13139,9 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 6,
+   "best_season_rank": 7,
    "first_seen": "2026-09-16",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -12574,7 +13175,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 73,
+   "best_season_rank": 79,
    "first_seen": "2026-09-16",
    "last_seen": "2026-09-16",
    "badges": []
@@ -12596,7 +13197,7 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 28,
+   "best_season_rank": 30,
    "first_seen": "2026-09-18",
    "last_seen": "2026-10-16",
    "badges": [
@@ -12637,7 +13238,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 65,
+   "best_season_rank": 70,
    "first_seen": "2026-09-20",
    "last_seen": "2026-09-20",
    "badges": []
@@ -12659,7 +13260,7 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 38,
+   "best_season_rank": 39,
    "first_seen": "2026-09-23",
    "last_seen": "2026-09-23",
    "badges": [
@@ -12691,7 +13292,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 53,
+   "best_season_rank": 55,
    "first_seen": "2026-09-23",
    "last_seen": "2026-10-07",
    "badges": []
@@ -12713,7 +13314,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 62,
+   "best_season_rank": 67,
    "first_seen": "2026-09-23",
    "last_seen": "2026-09-23",
    "badges": []
@@ -12735,7 +13336,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 25,
+   "best_season_rank": 27,
    "first_seen": "2026-09-24",
    "last_seen": "2026-10-25",
    "badges": []
@@ -12757,7 +13358,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 72,
+   "best_season_rank": 78,
    "first_seen": "2026-10-01",
    "last_seen": "2026-10-01",
    "badges": []
@@ -12779,7 +13380,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 52,
+   "best_season_rank": 54,
    "first_seen": "2026-10-09",
    "last_seen": "2026-10-09",
    "badges": []
@@ -12801,7 +13402,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 61,
+   "best_season_rank": 66,
    "first_seen": "2026-10-09",
    "last_seen": "2026-10-09",
    "badges": []
@@ -12823,7 +13424,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 50,
+   "best_season_rank": 52,
    "first_seen": "2026-10-16",
    "last_seen": "2026-11-08",
    "badges": []
@@ -12845,7 +13446,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 47,
+   "best_season_rank": 49,
    "first_seen": "2026-10-16",
    "last_seen": "2026-11-08",
    "badges": []
@@ -12867,7 +13468,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 32,
+   "best_season_rank": 34,
    "first_seen": "2026-10-18",
    "last_seen": "2026-10-21",
    "badges": []
@@ -12889,21 +13490,21 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 57,
+   "best_season_rank": 61,
    "first_seen": "2026-10-18",
    "last_seen": "2026-10-21",
    "badges": []
   },
   "вуки": {
-   "games": 9,
+   "games": 12,
    "wins": 3,
    "seconds": 0,
    "thirds": 2,
    "fourths": 1,
    "podiums": 5,
-   "points_total": 17330,
+   "points_total": 18430,
    "max_points": 3560,
-   "kills": 10,
+   "kills": 14,
    "bh_titles": 0,
    "deep_wins": 0,
    "joker_wins": 0,
@@ -12911,9 +13512,9 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 8,
+   "best_season_rank": 10,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -12927,6 +13528,10 @@
     {
      "emoji": "🥊",
      "text": "Bounty-победитель"
+    },
+    {
+     "emoji": "🎯",
+     "text": "Частый гость (10+ турниров)"
     }
    ]
   },
@@ -12947,7 +13552,7 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 29,
+   "best_season_rank": 31,
    "first_seen": "2026-10-21",
    "last_seen": "2026-11-04",
    "badges": [
@@ -12972,13 +13577,13 @@
    ]
   },
   "kir": {
-   "games": 9,
+   "games": 11,
    "wins": 1,
-   "seconds": 1,
+   "seconds": 2,
    "thirds": 0,
    "fourths": 1,
-   "podiums": 2,
-   "points_total": 12400,
+   "podiums": 3,
+   "points_total": 15040,
    "max_points": 4130,
    "kills": 7,
    "bh_titles": 0,
@@ -12988,9 +13593,9 @@
    "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 14,
+   "best_season_rank": 13,
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "badges": [
     {
      "emoji": "🥇",
@@ -13008,6 +13613,10 @@
     {
      "emoji": "🥊",
      "text": "Bounty-победитель"
+    },
+    {
+     "emoji": "🎯",
+     "text": "Частый гость (10+ турниров)"
     }
    ]
   },
@@ -13028,32 +13637,55 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 76,
+   "best_season_rank": 82,
    "first_seen": "2026-10-21",
    "last_seen": "2026-10-21",
    "badges": []
   },
   "rixter": {
-   "games": 7,
-   "wins": 0,
+   "games": 10,
+   "wins": 1,
    "seconds": 1,
    "thirds": 1,
    "fourths": 0,
-   "podiums": 2,
-   "points_total": 8610,
-   "max_points": 2460,
-   "kills": 0,
-   "bh_titles": 0,
+   "podiums": 3,
+   "points_total": 13160,
+   "max_points": 3530,
+   "kills": 8,
+   "bh_titles": 1,
    "deep_wins": 0,
    "joker_wins": 0,
    "mafia_wins": 0,
-   "bounty_wins": 0,
+   "bounty_wins": 1,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 17,
+   "best_season_rank": 15,
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-20",
-   "badges": []
+   "last_seen": "2026-11-29",
+   "badges": [
+    {
+     "emoji": "🥇",
+     "text": "1 победа",
+     "n": 1
+    },
+    {
+     "emoji": "💀",
+     "text": "Bounty Hunter ×1",
+     "n": 1
+    },
+    {
+     "emoji": "💎",
+     "text": "Большой улов (3500+ очков за турнир)"
+    },
+    {
+     "emoji": "🥊",
+     "text": "Bounty-победитель"
+    },
+    {
+     "emoji": "🎯",
+     "text": "Частый гость (10+ турниров)"
+    }
+   ]
   },
   "deksik": {
    "games": 5,
@@ -13072,7 +13704,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 40,
+   "best_season_rank": 41,
    "first_seen": "2026-10-23",
    "last_seen": "2026-11-15",
    "badges": []
@@ -13094,7 +13726,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 33,
+   "best_season_rank": 35,
    "first_seen": "2026-10-23",
    "last_seen": "2026-11-11",
    "badges": [
@@ -13122,7 +13754,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 49,
+   "best_season_rank": 51,
    "first_seen": "2026-10-28",
    "last_seen": "2026-10-28",
    "badges": []
@@ -13144,7 +13776,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 56,
+   "best_season_rank": 58,
    "first_seen": "2026-10-28",
    "last_seen": "2026-10-28",
    "badges": []
@@ -13166,7 +13798,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 66,
+   "best_season_rank": 71,
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-13",
    "badges": []
@@ -13188,7 +13820,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 59,
+   "best_season_rank": 63,
    "first_seen": "2026-10-30",
    "last_seen": "2026-10-30",
    "badges": []
@@ -13210,7 +13842,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 45,
+   "best_season_rank": 47,
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "badges": []
@@ -13232,7 +13864,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 35,
+   "best_season_rank": 37,
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-15",
    "badges": []
@@ -13254,7 +13886,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 27,
+   "best_season_rank": 29,
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-15",
    "badges": [
@@ -13281,20 +13913,42 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 21,
+   "best_season_rank": 25,
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-20",
    "badges": []
   },
   "сицилиец": {
-   "games": 2,
+   "games": 3,
+   "wins": 0,
+   "seconds": 1,
+   "thirds": 0,
+   "fourths": 1,
+   "podiums": 1,
+   "points_total": 6490,
+   "max_points": 3240,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 23,
+   "first_seen": "2026-11-08",
+   "last_seen": "2026-11-27",
+   "badges": []
+  },
+  "одинребай": {
+   "games": 4,
    "wins": 0,
    "seconds": 1,
    "thirds": 0,
    "fourths": 0,
    "podiums": 1,
-   "points_total": 3250,
-   "max_points": 3020,
+   "points_total": 6970,
+   "max_points": 4760,
    "kills": 0,
    "bh_titles": 0,
    "deep_wins": 0,
@@ -13303,32 +13957,15 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 36,
+   "best_season_rank": 19,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
-   "badges": []
-  },
-  "одинребай": {
-   "games": 2,
-   "wins": 0,
-   "seconds": 0,
-   "thirds": 0,
-   "fourths": 0,
-   "podiums": 0,
-   "points_total": 2210,
-   "max_points": 1620,
-   "kills": 0,
-   "bh_titles": 0,
-   "deep_wins": 0,
-   "joker_wins": 0,
-   "mafia_wins": 0,
-   "bounty_wins": 0,
-   "champion_seasons": [],
-   "rating_top3": [],
-   "best_season_rank": 43,
-   "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
-   "badges": []
+   "last_seen": "2026-11-29",
+   "badges": [
+    {
+     "emoji": "💎",
+     "text": "Большой улов (3500+ очков за турнир)"
+    }
+   ]
   },
   "александр": {
    "games": 1,
@@ -13347,7 +13984,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 78,
+   "best_season_rank": 86,
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-08",
    "badges": []
@@ -13369,7 +14006,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 79,
+   "best_season_rank": 87,
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-08",
    "badges": []
@@ -13391,7 +14028,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 81,
+   "best_season_rank": 90,
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-08",
    "badges": []
@@ -13413,7 +14050,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 54,
+   "best_season_rank": 56,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-18",
    "badges": []
@@ -13435,7 +14072,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 46,
+   "best_season_rank": 48,
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "badges": [
@@ -13462,7 +14099,7 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 51,
+   "best_season_rank": 53,
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "badges": []
@@ -13484,21 +14121,21 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 68,
+   "best_season_rank": 73,
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "badges": []
   },
   "джаш": {
-   "games": 1,
+   "games": 3,
    "wins": 0,
    "seconds": 0,
-   "thirds": 0,
+   "thirds": 1,
    "fourths": 0,
-   "podiums": 0,
-   "points_total": 160,
-   "max_points": 160,
-   "kills": 0,
+   "podiums": 1,
+   "points_total": 2160,
+   "max_points": 1670,
+   "kills": 1,
    "bh_titles": 0,
    "deep_wins": 0,
    "joker_wins": 0,
@@ -13506,21 +14143,21 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 82,
+   "best_season_rank": 46,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-27",
    "badges": []
   },
   "f4ntik": {
-   "games": 1,
+   "games": 3,
    "wins": 1,
    "seconds": 0,
    "thirds": 0,
    "fourths": 0,
    "podiums": 1,
-   "points_total": 5210,
+   "points_total": 6010,
    "max_points": 5210,
-   "kills": 0,
+   "kills": 1,
    "bh_titles": 0,
    "deep_wins": 0,
    "joker_wins": 0,
@@ -13530,7 +14167,7 @@
    "rating_top3": [],
    "best_season_rank": 24,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-27",
    "badges": [
     {
      "emoji": "🥇",
@@ -13560,9 +14197,185 @@
    "bounty_wins": 0,
    "champion_seasons": [],
    "rating_top3": [],
-   "best_season_rank": 60,
+   "best_season_rank": 64,
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
+   "badges": []
+  },
+  "pigeon": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 920,
+   "max_points": 920,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 59,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "badges": []
+  },
+  "золотыезубы": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 920,
+   "max_points": 920,
+   "kills": 2,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 60,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "badges": []
+  },
+  "zubo4istka": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 210,
+   "max_points": 210,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 85,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "badges": []
+  },
+  "шулер228": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 2180,
+   "max_points": 2180,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
+   "badges": []
+  },
+  "atlas": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 720,
+   "max_points": 720,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
+   "badges": []
+  },
+  "анаконда": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 360,
+   "max_points": 360,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 76,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
+   "badges": []
+  },
+  "shiro": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 230,
+   "max_points": 230,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 83,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
+   "badges": []
+  },
+  "kataklizm": {
+   "games": 1,
+   "wins": 0,
+   "seconds": 0,
+   "thirds": 0,
+   "fourths": 0,
+   "podiums": 0,
+   "points_total": 170,
+   "max_points": 170,
+   "kills": 0,
+   "bh_titles": 0,
+   "deep_wins": 0,
+   "joker_wins": 0,
+   "mafia_wins": 0,
+   "bounty_wins": 0,
+   "champion_seasons": [],
+   "rating_top3": [],
+   "best_season_rank": 89,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
    "badges": []
   }
  }
