@@ -32,14 +32,15 @@ HEADER_RE = re.compile(
     r"^[👑🏆]?\s*ПОБЕДИТЕ(?:ЛИ)?(?:\s+ТУРНИРА)?:?\s*(?P<name>.*?)\s*$", re.IGNORECASE
 )
 # строка результата: медаль / номер места / 🌟 / 🩸 / 👑, затем имя, опционально "(роль)",
-# опционально ": N ☠" (иногда ☠️ с variation selector U+FE0F), опционально "- очки";
-# в финале места бывают "1. Ник 👑" / "2. Ник 🥈" / "👑 Туз"
+# kills: старый ": N ☠" или новый после очков " · Nx🥊";
+# очки: "- N"; в финале "1. Ник 👑" / "👑 Туз"
 RESULT_RE = re.compile(
     r"^(?P<place>🥇|🥈|🥉|🌟|🩸|👑|\d{1,2})[\s.]*"
     r"(?P<name>.+?)"
     r"(?:\s*\([^)]*\))?"       # роль в скобках, напр. "(Дон Эладио🔥)" — отбрасываем
     r"(?:\s*:\s*(?P<kills>\d+)\s*☠\uFE0F?)?"
     r"(?:\s*[-–—]\s*(?P<points>\d+))?"
+    r"(?:\s*[·•]\s*(?P<kills_x>\d+)\s*x\s*🥊)?"
     r"\s*[🔥💥⚡️👑🥇🥈🥉🌟]*\s*$"
 )
 MEDAL_PLACE = {"🥇": 1, "🥈": 2, "🥉": 3, "👑": 1}
@@ -126,11 +127,12 @@ def parse_result_lines(lines: list[str], start: int) -> tuple[list[dict], list[s
             continue
         p = m.group("place")
         place = MEDAL_PLACE.get(p) or (int(p) if p.isdigit() else place + 1)
+        kills_raw = m.group("kills") or m.group("kills_x")
         results.append(
             {
                 "place": place,
                 "raw_name": m.group("name").strip().rstrip(".,;:"),
-                "kills": int(m.group("kills")) if m.group("kills") else None,
+                "kills": int(kills_raw) if kills_raw else None,
                 "points": int(m.group("points")) if m.group("points") else None,
             }
         )
